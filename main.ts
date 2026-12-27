@@ -1,9 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/* Mayo crust for even browning, grated cheese to the crusts, lid steam to finish the melt. */
+/* Parmesan frico skirt: a ring of grated cheese in the skillet fuses to the sandwich as a lacy crisp halo. */
 const line =
-  "Spread 1 tsp mayo edge-to-edge on two 15mm sourdough slices, pile 60g grated Gruyere and cheddar to the crusts, cook mayo-side down in a dry pan on low 3 minutes per side, lid 30 seconds to melt.";
+  "Butter two 12mm brioche slices, fill with 70g shredded fontina and aged cheddar, press into a 160°C skillet ringed with 20g grated Parmesan; 2½ minutes per side fuses a lacy, shattering cheese skirt.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || ".";
 mkdirSync(outDir, { recursive: true });
